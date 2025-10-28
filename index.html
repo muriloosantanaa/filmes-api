@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Busca de Filmes (IMDb via OMDb)</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="estilos.css" />
 </head>
 <body>
   <!-- CONTAINER PRINCIPAL -->
@@ -31,6 +31,15 @@
         <button id="botao-buscar" onclick="buscarFilmes()">Buscar</button>
       </div>
 
+      <hr>
+  <!-- API que lista filmes por ator -->    
+<h2>Buscar filmes por ator</h2>
+<div class="barra-pesquisa">
+  <input type="text" id="inputAtor" placeholder="Digite o nome de um ator ou atriz">
+  <button id="btnBuscarAtor">Buscar</button>
+</div>
+
+      <div id="resultadoAtor" class="grid"></div>
       <p id="mensagem-status" class="status"></p>
     </section>
 
